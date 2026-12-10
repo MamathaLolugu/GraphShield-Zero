@@ -1,0 +1,76 @@
+# GraphShield-Zero — .gitignore
+# ==============================
+# DO NOT commit datasets, model weights, or sensitive files
+
+# ─── Datasets (large binary files) ─────────────────────────
+data/raw/
+data/processed/
+data/samples/*.csv
+*.csv
+*.pcap
+data/graphs/
+*.zip
+# ─── Model checkpoints ──────────────────────────────────────
+models/
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# ─── Experiment outputs ─────────────────────────────────────
+experiments/
+!experiments/.gitkeep
+
+# ─── Python cache ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# ─── Virtual environments ───────────────────────────────────
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# ─── Jupyter Notebooks ──────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── Node.js / React ────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/build/
+*.lock
+!package-lock.json
+
+# ─── IDE / OS files ─────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ───────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Environment files ──────────────────────────────────────
+.env
+.env.local
+.env.production
+backend/.env
+
+# ─── Temporary files ────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak
+.env.*
+!.env.example
