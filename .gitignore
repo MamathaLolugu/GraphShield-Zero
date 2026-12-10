@@ -3,7 +3,7 @@
 # DO NOT commit datasets, model weights, or sensitive files
 
 # ─── Datasets (large binary files) ─────────────────────────
-# data/raw/
+# data/raw/UNSW-NB15
 # data/processed/
 # data/samples/*.csv
 *.csv
