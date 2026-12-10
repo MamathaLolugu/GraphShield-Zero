@@ -1,0 +1,48 @@
+{
+  "raw_train_rows": 175341,
+  "raw_test_rows": 82332,
+  "class_distribution": {
+    "Normal": 56000,
+    "Generic": 40000,
+    "Exploits": 33393,
+    "Fuzzers": 18184,
+    "Dos": 12264,
+    "Reconnaissance": 10491,
+    "Analysis": 2000,
+    "Backdoor": 1746,
+    "Shellcode": 1133,
+    "Worms": 130
+  },
+  "n_features": 42,
+  "n_classes": 10,
+  "class_names": [
+    "Analysis",
+    "Backdoor",
+    "Dos",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Normal",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "class_weights": {
+    "0": 7.953041622198506,
+    "1": 9.082266910420476,
+    "2": 1.3007505672892303,
+    "3": 0.48173766888615943,
+    "4": 0.8954578226387887,
+    "5": 0.7575865399278199,
+    "6": 0.2661428571428571,
+    "7": 1.544295927883121,
+    "8": 14.330769230769231,
+    "9": 123.17355371900827
+  },
+  "train_rows": 149040,
+  "train_path": "C:\\Users\\mamat\\OneDrive\\Documents\\GraphShield-Zero\\data\\processed\\unsw\\train.csv",
+  "val_rows": 26301,
+  "val_path": "C:\\Users\\mamat\\OneDrive\\Documents\\GraphShield-Zero\\data\\processed\\unsw\\val.csv",
+  "test_rows": 82332,
+  "test_path": "C:\\Users\\mamat\\OneDrive\\Documents\\GraphShield-Zero\\data\\processed\\unsw\\test.csv"
+}

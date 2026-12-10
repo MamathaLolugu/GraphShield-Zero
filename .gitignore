@@ -3,9 +3,9 @@
 # DO NOT commit datasets, model weights, or sensitive files
 
 # ─── Datasets (large binary files) ─────────────────────────
-data/raw/
-data/processed/
-data/samples/*.csv
+# data/raw/
+# data/processed/
+# data/samples/*.csv
 *.csv
 *.pcap
 data/graphs/
